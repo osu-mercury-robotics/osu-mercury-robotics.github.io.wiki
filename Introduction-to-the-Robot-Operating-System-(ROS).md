@@ -1,5 +1,5 @@
 ## Introduction
-The [Robotic Operating System (ROS)](https://www.ros.org/) is a software development kit (SDK) that provides many important functionalities desirable when programming robots. Despite its name, it is not an operating system; it can run on both Windows and Linux. A newer version of ROS, called ROS2, is being developed and adopted. The two versions have variations, but conceptually are very similar.
+The [Robot Operating System (ROS)](https://www.ros.org/) is a software development kit (SDK) that provides many important functionalities desirable when programming robots. Despite its name, it is not an operating system; it can run on both Windows and Linux. A newer version of ROS, called ROS2, is being developed and adopted. The two versions have variations, but conceptually are very similar.
 
 The most important part of ROS is its ability to **send messages between separately running programs**. For example, a Python program can use ROS to easily send information to a separate program written in C++. It even allows for programs on separate computers to communicate. This allows for incredible flexibility and modularity in design, as well as the opportunity to reuse repetitive code between projects/applications.
 
