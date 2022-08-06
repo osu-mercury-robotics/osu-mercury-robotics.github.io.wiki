@@ -1,8 +1,11 @@
 # Contents
 [[Home]]
 
-# Electrical
+## Mechanical
+[[Composite Materials]]
+
+## Electrical
 [[Printed Circuit Board (PCB) Design]]
 
-# Software
+## Software
 [[Introduction to the Robot Operating System (ROS)]]
